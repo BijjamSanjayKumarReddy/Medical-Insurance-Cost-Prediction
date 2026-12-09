@@ -1,0 +1,1037 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071a2e">
+    <meta name="description" content="AarogyaSure healthcare premium estimation platform.">
+
+    <title>AarogyaSure | Health Protection Intelligence</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="topbar-left">
+        <span class="live-dot"></span>
+        HEALTH PROTECTION • SMART ESTIMATES • CUSTOMER FIRST
+    </div>
+    <span class="topbar-right">Support: Mon–Sat | 9 AM–6 PM</span>
+</div>
+
+<!-- NAVIGATION -->
+<header class="navbar" id="navbar">
+
+    <a href="#home" class="brand">
+        <span class="brand-icon">✚</span>
+        <span class="brand-name">
+            Aarogya<span>Sure</span>
+            <small>HEALTH PROTECTION INTELLIGENCE</small>
+        </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+        ☰
+    </button>
+
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#plans">Plans</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#media">Media</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#location">Location</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="#calculator" class="nav-cta">Get Premium Estimate ↗</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content reveal">
+
+        <span class="eyebrow">
+            <span class="live-dot"></span>
+            A SMARTER APPROACH TO HEALTH PLANNING
+        </span>
+
+        <h1>
+            Protection that puts
+            <span>your health first.</span>
+        </h1>
+
+        <p>
+            Explore healthcare protection categories, understand estimated
+            premiums and discover how eligible benefits can affect an
+            illustrative insurance calculation.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#calculator" class="btn btn-primary">
+                Calculate My Premium →
+            </a>
+
+            <a href="#plans" class="btn btn-outline">
+                Explore Plans
+            </a>
+        </div>
+
+        <div class="trust-line">
+            <span>✓ Transparent estimate</span>
+            <span>✓ Clear discount breakdown</span>
+            <span>✓ Instant calculation</span>
+        </div>
+
+        <div class="hero-premium-link">
+            <span class="premium-pulse"></span>
+            <div>
+                <small>YOUR HEALTH ESTIMATE</small>
+                <strong>Start your premium calculation</strong>
+            </div>
+            <a href="#calculator">→</a>
+        </div>
+
+    </div>
+
+    <div class="hero-visual reveal">
+
+        <div class="hero-image-frame">
+
+            <img
+                src="{{ url_for('static', filename='images/healthcare-1.jpg.png') }}"
+                alt="Healthcare professional supporting a patient"
+                onerror="this.style.display='none'; this.parentElement.classList.add('image-fallback');"
+            >
+
+            <div class="image-fallback-text">
+                <span>✚</span>
+                <strong>Healthcare and wellbeing</strong>
+            </div>
+
+            <div class="hero-floating">
+                <span class="floating-icon">♡</span>
+                <div>
+                    <small>YOUR WELLBEING</small>
+                    <strong>Always matters</strong>
+                </div>
+            </div>
+
+            <div class="hero-stat">
+                <small>SMART ESTIMATION</small>
+                <strong>Made simple.</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRUST STRIP -->
+<section class="stats-strip">
+    <div class="stat-item">
+        <strong class="counter" data-target="3">0</strong>
+        <span>Plan categories</span>
+    </div>
+
+    <div class="stat-item">
+        <strong class="counter" data-target="24">0</strong>
+        <span>Hour demo access</span>
+    </div>
+
+    <div class="stat-item">
+        <strong class="counter" data-target="100">0</strong>
+        <span>Transparent calculations</span>
+    </div>
+
+    <div class="stat-item">
+        <strong id="liveClock">--:--:--</strong>
+        <span>Local time</span>
+    </div>
+</section>
+
+<!-- SCROLLING ANNOUNCEMENT -->
+<div class="ticker">
+    <div class="ticker-track">
+        <span>✦ HEALTH FIRST</span>
+        <span>✦ FAMILY WELLNESS</span>
+        <span>✦ SMART ESTIMATES</span>
+        <span>✦ CLEAR CALCULATIONS</span>
+        <span>✦ PLAN WITH CONFIDENCE</span>
+        <span>✦ HEALTH FIRST</span>
+        <span>✦ FAMILY WELLNESS</span>
+        <span>✦ SMART ESTIMATES</span>
+        <span>✦ CLEAR CALCULATIONS</span>
+        <span>✦ PLAN WITH CONFIDENCE</span>
+    </div>
+</div>
+
+<!-- SCROLLING IMAGE STRIP -->
+<section class="image-marquee-section">
+
+    <div class="image-marquee-heading">
+        <span class="section-label">HEALTHCARE GALLERY</span>
+        <h2>Care, wellness and <span>protection.</span></h2>
+    </div>
+
+    <div class="image-marquee">
+        <div class="image-marquee-track">
+
+            <img src="{{ url_for('static', filename='images/healthcare-1.jpg.png') }}" alt="Healthcare consultation">
+            <img src="{{ url_for('static', filename='images/healthcare-2.jpg.png') }}" alt="Medical care">
+            <img src="{{ url_for('static', filename='images/healthcare-3.jpg.png') }}" alt="Family wellness">
+            <img src="{{ url_for('static', filename='images/healthcare-4.jpg.png') }}" alt="Family wellness">
+            <img src="{{ url_for('static', filename='images/healthcare-5.jpg.png') }}" alt="Family wellness">
+
+
+            <img src="{{ url_for('static', filename='images/healthcare-1.jpg.png') }}" alt="Healthcare consultation">
+            <img src="{{ url_for('static', filename='images/healthcare-2.jpg.png') }}" alt="Medical care">
+            <img src="{{ url_for('static', filename='images/healthcare-3.jpg.png') }}" alt="Family wellness">
+            <img src="{{ url_for('static', filename='images/healthcare-4.jpg.png') }}" alt="Family wellness">
+            <img src="{{ url_for('static', filename='images/healthcare-5.jpg.png') }}" alt="Family wellness">
+
+        </div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+
+    <div class="about-visual reveal">
+
+        <img
+            src="{{ url_for('static', filename='images/healthcare-2.jpg.png') }}"
+            alt="Healthcare consultation"
+        >
+
+        <div class="image-caption">
+            <small>OUR APPROACH</small>
+            <strong>Clarity in every calculation.</strong>
+        </div>
+
+    </div>
+
+    <div class="about-copy reveal">
+
+        <span class="section-label">ABOUT AAROGYASURE</span>
+
+        <h2>
+            Health planning with
+            <span>more clarity.</span>
+        </h2>
+
+        <p>
+            AarogyaSure is an educational health-insurance estimation
+            platform concept. It demonstrates how customer information,
+            machine-learning predictions and configurable benefit rules
+            can be presented in a clear digital experience.
+        </p>
+
+        <p>
+            The project combines Python, Flask, machine learning,
+            HTML, CSS and JavaScript to demonstrate an interactive
+            insurance-style website.
+        </p>
+
+        <div class="check-list">
+            <span>✓ Interactive premium estimation</span>
+            <span>✓ Transparent discount eligibility</span>
+            <span>✓ Responsive customer experience</span>
+            <span>✓ Duration-based premium calculation</span>
+        </div>
+
+        <a href="#calculator" class="text-link">
+            Try the calculator →
+        </a>
+
+    </div>
+
+</section>
+
+<!-- PLANS -->
+<section class="section section-soft" id="plans">
+
+    <div class="section-heading reveal">
+        <span class="section-label">PLAN CATEGORIES</span>
+        <h2>Explore protection for <span>every life stage.</span></h2>
+        <p>Choose a category to explore the estimation experience.</p>
+    </div>
+
+    <div class="plan-grid">
+
+        <article class="plan-card reveal">
+            <div class="plan-icon">♙</div>
+            <span class="plan-number">01 / INDIVIDUAL</span>
+            <h3>Individual Care</h3>
+            <p>An illustrative estimate for an individual customer.</p>
+            <a href="#calculator" class="text-link">Explore category →</a>
+        </article>
+
+        <article class="plan-card featured-plan reveal">
+            <div class="popular-tag">FEATURED CATEGORY</div>
+            <div class="plan-icon">⌂</div>
+            <span class="plan-number">02 / FAMILY</span>
+            <h3>Family Care</h3>
+            <p>Explore a sample family-based calculation.</p>
+            <a href="#calculator" class="text-link">Explore category →</a>
+        </article>
+
+        <article class="plan-card reveal">
+            <div class="plan-icon">♡</div>
+            <span class="plan-number">03 / SENIOR</span>
+            <h3>Senior Care</h3>
+            <p>Explore an estimate for an older adult customer.</p>
+            <a href="#calculator" class="text-link">Explore category →</a>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- BENEFITS -->
+<section class="section" id="benefits">
+
+    <div class="section-heading reveal">
+        <span class="section-label">PLATFORM FEATURES</span>
+        <h2>Designed around <span>clear information.</span></h2>
+    </div>
+
+    <div class="benefit-grid">
+
+        <article class="benefit-card reveal">
+            <span>⌁</span>
+            <h3>Smart estimation</h3>
+            <p>Demonstrate how a machine-learning model estimates a base premium.</p>
+        </article>
+
+        <article class="benefit-card reveal">
+            <span>%</span>
+            <h3>Discount transparency</h3>
+            <p>Understand which sample benefit rules apply to the estimate.</p>
+        </article>
+
+        <article class="benefit-card reveal">
+            <span>◷</span>
+            <h3>Flexible duration</h3>
+            <p>View illustrative payments by years, months or days.</p>
+        </article>
+
+        <article class="benefit-card reveal">
+            <span>▤</span>
+            <h3>Clear breakdown</h3>
+            <p>Review base premium, discounts, coverage and final payment.</p>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- IMAGE SLIDESHOW -->
+<section class="showcase-section">
+
+    <div class="showcase-copy reveal">
+
+        <span class="section-label">HEALTH AND WELLNESS</span>
+
+        <h2>
+            Care begins with
+            <span>awareness.</span>
+        </h2>
+
+        <p>
+            Explore healthcare visuals that represent the people
+            and values behind this project.
+        </p>
+
+        <div class="slide-controls">
+            <button id="prevSlide" aria-label="Previous image">←</button>
+            <span id="slideCount">01 / 03</span>
+            <button id="nextSlide" aria-label="Next image">→</button>
+        </div>
+
+    </div>
+
+    <div class="slideshow reveal">
+
+        <img
+            id="slideImage"
+            src="{{ url_for('static', filename='images/healthcare-1.jpg.png') }}"
+            alt="Healthcare and wellness"
+        >
+
+        <div class="slide-shade"></div>
+
+        <div class="slide-caption">
+            <small id="slideKicker">HEALTHCARE</small>
+            <h3 id="slideTitle">Your health matters.</h3>
+        </div>
+
+        <div class="slide-dots" id="slideDots">
+            <button class="active" data-slide="0" aria-label="Slide 1"></button>
+            <button data-slide="1" aria-label="Slide 2"></button>
+            <button data-slide="2" aria-label="Slide 3"></button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VIDEO ADVERTISEMENTS -->
+<section class="media-section" id="media">
+
+    <div class="section-heading light-heading reveal">
+        <span class="section-label">AAROGYASURE MEDIA CENTER</span>
+        <h2>Health awareness <span>in motion.</span></h2>
+        <p>Healthcare videos play automatically and loop while the page is open.</p>
+    </div>
+
+    <div class="video-grid">
+
+        <article class="video-card reveal">
+            <video autoplay muted loop playsinline preload="auto"
+                   poster="{{ url_for('static', filename='images/healthcare-1.jpg.png') }}">
+                <source src="{{ url_for('static', filename='videos/healthcare-ad-1.mp4') }}" type="video/mp4">
+            </video>
+            <div class="video-label">
+                <small>FEATURED</small>
+                <h3>Put your health first</h3>
+            </div>
+        </article>
+
+        <article class="video-card reveal">
+            <video autoplay muted loop playsinline preload="auto"
+                   poster="{{ url_for('static', filename='images/healthcare-2.jpg.png') }}">
+                <source src="{{ url_for('static', filename='videos/healthcare-ad-2.mp4') }}" type="video/mp4">
+            </video>
+            <div class="video-label">
+                <small>FAMILY WELLNESS</small>
+                <h3>Care for those you love</h3>
+            </div>
+        </article>
+
+        <article class="video-card reveal">
+            <video autoplay muted loop playsinline preload="auto"
+                   poster="{{ url_for('static', filename='images/healthcare-3.jpg.png') }}">
+                <source src="{{ url_for('static', filename='videos/healthcare-ad-3.mp4') }}" type="video/mp4">
+            </video>
+            <div class="video-label">
+                <small>HEALTH AWARENESS</small>
+                <h3>Make wellness a habit</h3>
+            </div>
+        </article>
+
+    </div>
+
+    <p class="media-note">
+        Videos are muted for browser autoplay compatibility.
+    </p>
+
+</section>
+
+<!-- PREMIUM CALCULATOR -->
+<section class="calculator-section" id="calculator">
+
+    <div class="calculator-layout">
+
+        <div class="calculator-intro reveal">
+
+            <span class="section-label">INTERACTIVE ESTIMATOR</span>
+
+            <h2>
+                Build your
+                <span>premium estimate.</span>
+            </h2>
+
+            <p>
+                Enter the customer details to request a prediction
+                from the trained machine-learning model.
+            </p>
+
+            <div class="intro-point">✓ ML-based annual premium prediction</div>
+            <div class="intro-point">✓ Backend discount calculation</div>
+            <div class="intro-point">✓ Insurance coverage estimate</div>
+            <div class="intro-point">✓ Duration-based premium total</div>
+
+            <div class="disclaimer-box">
+                <strong>Educational demonstration</strong>
+                <p>
+                    This project demonstrates premium estimation.
+                    It is not an actual insurance quotation or policy offer.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="calculator-card reveal">
+
+            <div class="calculator-heading">
+                <div>
+                    <small>PREMIUM ESTIMATION</small>
+                    <h3>Customer information</h3>
+                </div>
+                <span class="calculator-symbol">✚</span>
+            </div>
+
+            <form id="insuranceForm">
+
+                <div class="form-grid">
+                    <label>
+                        NAME
+                        <input type="text" id="name" min="1" max="120" placeholder="Enter the your name" required>
+                    </label>
+
+                    <label>
+                        Age
+                        <input type="number" id="age" min="1" max="120" placeholder="Example:30" required>
+                    </label>
+
+                    <label>
+                        Gender
+                        <select id="gender" required>
+                            <option value="">Select gender</option>
+                            <option value="0">Male</option>
+                            <option value="1">Female</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Height (cm)
+                        <input type="number" id="height" min="50" max="250" step="0.1" placeholder="Example: 170" required>
+                    </label>
+
+                    <label>
+                        Weight (kg)
+                        <input type="number" id="weight" min="10" max="400" step="0.1" placeholder="Example: 70" required>
+                    </label>
+
+                    <label>
+                        Calculated BMI
+                        <input type="text" id="bmi" readonly placeholder="Auto calculated">
+                    </label>
+
+                    <label>
+                        Family members
+                        <input type="number" id="familyMembers" min="0" max="30" placeholder=" Example:4" required>
+                    </label>
+
+                    <label>
+                        Region
+                        <select id="region" required>
+                            <option value="">Select region</option>
+                            <option value="0">Southeast</option>
+                            <option value="1">Southwest</option>
+                            <option value="2">Northeast</option>
+                            <option value="3">Northwest</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Medical expenses (₹)
+                        <input type="number" id="expenses" min="0" step="0.01" placeholder=" Example:25000" required>
+                    </label>
+
+                </div>
+
+                <div class="form-divider"></div>
+
+                <div class="eligibility-title">
+                    <div>
+                        <small>POLICY DURATION</small>
+                        <h4>Select your estimate duration</h4>
+                    </div>
+                </div>
+
+                <div class="duration-fields">
+
+                    <label>
+                        Duration
+                        <input type="number" id="duration" min="1" max="3650" value="1" step="1" required>
+                    </label>
+
+                    <label>
+                        Duration type
+                        <select id="durationType" required>
+                            <option value="year">Years</option>
+                            <option value="month">Months</option>
+                            <option value="day">Days</option>
+                        </select>
+                    </label>
+
+                </div>
+
+                <button class="btn btn-primary calculate-btn" type="submit" id="calculateButton">
+                    <span id="calculateButtonText">Calculate My Premium →</span>
+                    <span class="spinner" id="calculateSpinner" hidden></span>
+                </button>
+
+                <p class="form-error" id="formError" role="alert"></p>
+
+                <p class="secure-note">
+                    Your calculation is processed by the Flask prediction API.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RESULT REPORT -->
+<section class="results-section" id="quotation" hidden>
+
+    <div class="result-panel" id="resultPanel">
+
+        <div class="result-header">
+            <span class="section-label">AAROGYASURE ESTIMATION REPORT</span>
+            <h2>Your premium report</h2>
+            <p>Generated from your submitted customer information</p>
+        </div>
+
+        <!-- FIRST: BASE ANNUAL PREMIUM -->
+        <div class="annual-premium-card">
+            <span>PREDICTED ANNUAL PREMIUM</span>
+            <h2 id="basePremium">₹0.00</h2>
+            <p>Machine-learning model prediction before discount</p>
+        </div>
+
+        <!-- SECOND: INSURANCE COVERAGE -->
+        <div class="coverage-card">
+
+            <div class="coverage-top">
+                <div>
+                    <span class="section-label">INSURANCE COVERAGE</span>
+                    <h3>Estimated protection amount</h3>
+                </div>
+                <span class="shield-icon">🛡️</span>
+            </div>
+
+            <span class="coverage-caption">Estimated coverage based on the backend calculation</span>
+            <h2 id="reportCoverage">₹0.00</h2>
+
+            <p>
+                This is an illustrative coverage figure calculated by the
+                current project backend. It is not a confirmed policy sum insured.
+            </p>
+
+        </div>
+
+        <!-- PRINT BUTTON AFTER COVERAGE -->
+        <div class="print-action">
+            <button class="btn btn-primary" id="printResult" type="button">
+                Print Premium Report ↗
+            </button>
+        </div>
+
+        <!-- COMPLETE DETAILS -->
+        <div class="details-heading">
+            <span class="section-label">COMPLETE BREAKDOWN</span>
+            <h3>Customer and premium details</h3>
+        </div>
+
+        <div class="detail-card">
+            <h4>01. Customer information</h4>
+
+            <div class="detail-grid">
+                <div><span>Name</span><strong id="outputName">—</strong></div>
+                <div><span>Age</span><strong id="reportAge">—</strong></div>
+                <div><span>Gender</span><strong id="reportGender">—</strong></div>
+                <div><span>BMI</span><strong id="reportBMI">—</strong></div>
+                <div><span>Family members</span><strong id="reportFamily">—</strong></div>
+                <div><span>Region</span><strong id="reportRegion">—</strong></div>
+                <div><span>Medical expenses</span><strong id="reportExpenses">—</strong></div>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h4>02. Discount calculation</h4>
+
+            <div class="detail-row">
+                <span>Discount percentage</span>
+                <strong id="discountPercent">0%</strong>
+            </div>
+
+            <div class="detail-row discount-row">
+                <span>Discount amount</span>
+                <strong id="discountAmount">₹0.00</strong>
+            </div>
+
+            <div class="discount-reasons">
+                <strong>Applied discount rules</strong>
+                <ul id="discountReasons"></ul>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h4>03. Premium summary</h4>
+
+            <div class="detail-row">
+                <span>Base annual premium</span>
+                <strong id="reportBasePremium">₹0.00</strong>
+            </div>
+
+            <div class="detail-row discount-row">
+                <span>Discount amount</span>
+                <strong id="reportDiscountAmount">- ₹0.00</strong>
+            </div>
+
+            <div class="detail-row final-row">
+                <span>Final annual premium after discount</span>
+                <strong id="reportFinalPremium">₹0.00</strong>
+            </div>
+
+            <div class="detail-row">
+                <span>Monthly equivalent</span>
+                <strong id="monthlyPremium">₹0.00</strong>
+            </div>
+
+            <div class="detail-row">
+                <span>Selected duration</span>
+                <strong id="reportDuration">—</strong>
+            </div>
+
+            <div class="detail-row final-row">
+                <span>Total premium for selected duration</span>
+                <strong id="durationTotal">₹0.00</strong>
+            </div>
+        </div>
+
+        <p class="report-disclaimer">
+            This report is an educational project estimate. Actual premiums,
+            benefits, exclusions, coverage and payment terms are determined
+            by the relevant licensed insurer and policy wording.
+        </p>
+
+        <div class="report-footer">
+            <strong>AarogyaSure | Health Protection Intelligence</strong>
+            <span>Educational project developed by Sanjay Kumar Reddy Bijjam</span>
+        </div>
+
+        <!-- PAYMENT ACTION -->
+        <div class="payment-action">
+            <div>
+                <span class="section-label">PAYMENT DEMONSTRATION</span>
+                <h3>Continue to UPI payment</h3>
+                <p>Open the payment QR for the calculated duration total.</p>
+            </div>
+
+            <button class="btn btn-primary" id="openPayment" type="button">
+                Pay Now with UPI ↗
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PAYMENT QR MODAL -->
+<div class="payment-modal" id="paymentModal" aria-hidden="true">
+
+    <div class="payment-modal-card">
+
+        <button class="modal-close" id="closePayment" aria-label="Close payment window">
+            ×
+        </button>
+
+        <span class="section-label">SECURE UPI PAYMENT</span>
+        <h2>Scan to pay</h2>
+
+        <p class="payment-modal-description">
+            Scan this QR code using a UPI payment application.
+        </p>
+
+        <div class="qr-amount">
+            <small>PAYMENT AMOUNT</small>
+            <strong id="qrAmount">₹0.00</strong>
+        </div>
+
+        <div id="qrcode" class="qr-code-box"></div>
+
+        <p class="qr-instruction">
+            Open your UPI app → Scan QR → Check recipient and amount → Authorise payment.
+        </p>
+
+        <a href="#" id="openUpiApp" class="btn btn-primary">
+            Open UPI App
+        </a>
+
+        <p class="payment-warning">
+            Payment is not confirmed by this website. Do not treat this screen
+            as a receipt. A verified payment gateway integration is required
+            to confirm successful transactions.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- CLAIMS -->
+<section class="section claims-section" id="claims">
+
+    <div class="section-heading reveal">
+        <span class="section-label">CUSTOMER SUPPORT</span>
+        <h2>Claims information, <span>made understandable.</span></h2>
+        <p>This educational project does not submit or process real insurance claims.</p>
+    </div>
+
+    <div class="claims-grid">
+
+        <div class="claim-step reveal">
+            <span>01</span>
+            <h3>Review your policy</h3>
+            <p>Check policy wording, coverage, exclusions and required documents.</p>
+        </div>
+
+        <div class="claim-step reveal">
+            <span>02</span>
+            <h3>Contact your insurer</h3>
+            <p>Use the official contact details and claims process provided by your insurer.</p>
+        </div>
+
+        <div class="claim-step reveal">
+            <span>03</span>
+            <h3>Submit documents</h3>
+            <p>Follow the insurer's instructions for documents and claim updates.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LOCATION MAP -->
+<section class="location-section" id="location">
+
+    <div class="location-content reveal">
+
+        <span class="section-label">OUR PROJECT LOCATION</span>
+
+        <h2>Find us in <span>Hyderabad.</span></h2>
+
+        <p>
+            Explore the project location area on the map.
+            This is a general city reference, not a registered office address.
+        </p>
+
+        <div class="location-detail">
+            <span>⌖</span>
+            <div>
+                <strong>Hyderabad</strong>
+                <small>Telangana, India</small>
+            </div>
+        </div>
+
+        <a
+            class="btn btn-primary"
+            href="https://www.google.com/maps/search/?api=1&query=Hyderabad%2C+Telangana%2C+India"
+            target="_blank"
+            rel="noopener"
+        >
+            Open in Google Maps ↗
+        </a>
+
+    </div>
+
+    <div class="map-frame reveal">
+        <iframe
+            title="Map showing Hyderabad, Telangana"
+            src="https://www.google.com/maps?q=Hyderabad%2C%20Telangana%2C%20India&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</section>
+
+<!-- FAQ -->
+<section class="section faq-section" id="faq">
+
+    <div class="section-heading reveal">
+        <span class="section-label">HELP CENTER</span>
+        <h2>Frequently asked <span>questions.</span></h2>
+    </div>
+
+    <div class="faq-list reveal">
+
+        <details>
+            <summary>How is the annual premium predicted?</summary>
+            <p>The form sends customer information to your Flask API, which uses the saved machine-learning model.</p>
+        </details>
+
+        <details>
+            <summary>How is the discount calculated?</summary>
+            <p>The discount percentage is calculated by the existing Python backend rules.</p>
+        </details>
+
+        <details>
+            <summary>How is insurance coverage calculated?</summary>
+            <p>The current backend calculates coverage as ten times the final annual premium after discount.</p>
+        </details>
+
+        <details>
+            <summary>Can I print my premium report?</summary>
+            <p>Yes. Use the Print Premium Report button to print the estimate.</p>
+        </details>
+
+        <details>
+            <summary>Does scanning the UPI QR confirm payment?</summary>
+            <p>No. The QR opens a UPI payment request. Payment confirmation requires a verified payment gateway.</p>
+        </details>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+
+    <div class="contact-copy reveal">
+
+        <span class="section-label">CONTACT</span>
+
+        <h2>
+            Let's connect and
+            <span>build better awareness.</span>
+        </h2>
+
+        <p>Send a message about this educational project.</p>
+
+        <div class="contact-detail">
+            <span>✉</span>
+            <div>
+                <small>PROJECT EMAIL</small>
+                <strong>project@aarogyasure.example</strong>
+            </div>
+        </div>
+
+        <div class="contact-detail">
+            <span>⌖</span>
+            <div>
+                <small>PROJECT LOCATION</small>
+                <strong>Hyderabad, Telangana, India</strong>
+            </div>
+        </div>
+
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+
+        <h3>Send a message</h3>
+
+        <label>
+            Name
+            <input type="text" id="contactName" required maxlength="80" placeholder="Your name">
+        </label>
+
+        <label>
+            Email
+            <input type="email" id="contactEmail" required maxlength="120" placeholder="Your email">
+        </label>
+
+        <label>
+            Message
+            <textarea id="contactMessage" rows="4" required maxlength="1000" placeholder="How can we help?"></textarea>
+        </label>
+
+        <button class="btn btn-primary" type="submit">
+            Submit Demo Message →
+        </button>
+
+        <p id="contactStatus" class="contact-status">
+            Demo form only. It does not send or store messages.
+        </p>
+
+    </form>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <a href="#home" class="brand footer-brand">
+            <span class="brand-icon">✚</span>
+            <span class="brand-name">
+                Aarogya<span>Sure</span>
+                <small>HEALTH PROTECTION INTELLIGENCE</small>
+            </span>
+        </a>
+
+        <p>Better understanding begins with clear information.</p>
+
+        <a href="#home" class="back-top">Back to top ↑</a>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>© <span id="year"></span> AarogyaSure</span>
+        <span>Educational project developed by Sanjay Kumar Reddy Bijjam</span>
+        <span>
+            <a href="#about">About</a> ·
+            <a href="#contact">Contact</a> ·
+            <a href="#faq">FAQ</a>
+        </span>
+    </div>
+
+    <p class="footer-disclaimer">
+        AarogyaSure is an educational project concept, not a licensed insurer,
+        broker, healthcare provider or payment service. No insurance policy
+        is sold or issued through this website.
+    </p>
+
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a
+    href="https://wa.me/919999999999"
+    class="floating-contact whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Contact on WhatsApp"
+    title="WhatsApp"
+>
+    <span>☏</span>
+</a>
+
+<!-- FLOATING AI ASSISTANT -->
+<a
+    href="https://chatgpt.com/"
+    class="floating-contact ai-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Open AI assistant"
+    title="AI Assistant"
+>
+    <span>✳</span>
+</a>
+
+<!-- BACK TO TOP -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+    ↑
+</button>
+
+<!-- QR CODE LIBRARY -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
